@@ -10,4 +10,4 @@ Welcome to the Hackmud_t2-finder wiki!
 #2 gud
 
 for your stuff
-<a href="http://myplaylist-youtubemp3.com">
+[Download youtube playlists](http://myplaylist-youtubemp3.com)
